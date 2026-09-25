@@ -420,7 +420,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div style="top: 50%; left: 50%; display: none;" id="dialog" class="window"> 
 <div id="san">
 <a href="#" class="close agree"><img src="images/9110796_x_icon.png" alt="Close Advertisement Dialog" width="25" style="float:left; margin-right: 366px; margin-top: 70px;"></a>
-<img src="images/advertisment.jpg" alt="Psychic Reading Advertisement" width="750">
+<img src="images/advertisment.jpg?v=2" alt="Psychic Reading Advertisement" width="750">
 </div>
 </div>
 <!--<div style="width: 2478px; font-size: 32pt; color:white; display: none; opacity: 0.4; height:0" id="mask"></div>-->
