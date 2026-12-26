@@ -1,3 +1,5 @@
 error_log
 *.zip
 *.log
+__pycache__/
+*.pyc

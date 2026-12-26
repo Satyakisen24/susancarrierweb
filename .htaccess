@@ -1,9 +1,10 @@
 RewriteEngine on
 Options -Indexes
 
-# Force HTTPS
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Force HTTPS and canonical www host
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^susancarrier\.com$ [NC]
+RewriteRule ^(.*)$ https://www.susancarrier.com/$1 [L,R=301]
 
 RewriteCond %{HTTP_REFERER} !^http://susancarrier.com/.*$      [NC]
 RewriteCond %{HTTP_REFERER} !^http://susancarrier.com$      [NC]

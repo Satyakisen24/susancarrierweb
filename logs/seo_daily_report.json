@@ -1,9 +1,10 @@
 {
-  "timestamp": "2026-09-08T21:39:03.737029",
+  "timestamp": "2026-12-17T20:55:32.440224",
   "live_status": {
-    "online": true,
-    "status_code": 200,
-    "domain": "https://www.susancarrier.com"
+    "online": false,
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "domain": "https://www.susancarrier.com",
+    "latency_ms": 0
   },
   "overall_seo_score": 100,
   "target_keywords": [
@@ -23,65 +24,63 @@
     "psychic gold coast",
     "reiki brisbane"
   ],
-  "pages_audited": 17,
+  "pages_audited": 19,
   "results": [
     {
       "file": "index.html",
       "score": 100,
-      "title": "Best Psychic Brisbane | Clairvoyant & Medium Readings | Charmaine",
-      "description": "Accurate psychic, clairvoyant & medium readings in Brisbane by Charmaine. Trusted tarot, spirit guides & demon protection. Call 0411 839 534.",
-      "h1_count": 2,
+      "title": "Best Psychic Brisbane | Clairvoyant, Tarot & Medium Readings",
+      "description": "Accurate psychic, clairvoyant, tarot & medium readings in Brisbane by Charmaine. Trusted spirit guides, demon protection & house clearings. Call 0411 839 534.",
+      "canonical": "https://www.susancarrier.com/",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Trusted Psychic &amp; Clairvoyant in Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 12,
+      "has_og": true,
+      "total_images": 23,
+      "missing_alts": 0,
+      "matched_keywords_count": 8,
       "matched_keywords": [
         "psychic brisbane",
         "clairvoyant brisbane",
-        "psychic carina",
         "tarot readings brisbane",
+        "medium readings brisbane",
         "house clearings brisbane",
         "demon protection",
         "phone psychic readings australia",
-        "angel readings brisbane",
-        "psychic chermside",
-        "psychic south bank",
-        "psychic new farm",
-        "psychic paddington"
+        "angel readings brisbane"
       ],
       "issues": []
     },
     {
       "file": "index.php",
       "score": 100,
-      "title": "Best Psychic Brisbane | Clairvoyant & Medium Readings | Charmaine",
-      "description": "Accurate psychic, clairvoyant & medium readings in Brisbane by Charmaine. Trusted tarot, spirit guides & demon protection. Call 0411 839 534.",
-      "h1_count": 3,
+      "title": "Best Psychic Brisbane | Clairvoyant, Tarot & Medium Readings",
+      "description": "Accurate psychic, clairvoyant, tarot & medium readings in Brisbane by Charmaine. Trusted spirit guides, demon protection & house clearings. Call 0411 839 534.",
+      "canonical": "https://www.susancarrier.com/",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Trusted Psychic &amp; Clairvoyant in Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 12,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
+      "matched_keywords_count": 8,
       "matched_keywords": [
         "psychic brisbane",
         "clairvoyant brisbane",
-        "psychic carina",
         "tarot readings brisbane",
+        "medium readings brisbane",
         "house clearings brisbane",
         "demon protection",
         "phone psychic readings australia",
-        "angel readings brisbane",
-        "psychic chermside",
-        "psychic south bank",
-        "psychic new farm",
-        "psychic paddington"
+        "angel readings brisbane"
       ],
       "issues": []
     },
@@ -90,20 +89,23 @@
       "score": 100,
       "title": "Psychic Carina | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Carina. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/carina.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Carina, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
-        "psychic carina",
-        "demon protection"
+        "tarot readings brisbane",
+        "demon protection",
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -112,20 +114,23 @@
       "score": 100,
       "title": "Psychic Chermside | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Chermside. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/chermside.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Chermside, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection",
-        "psychic chermside"
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -134,20 +139,23 @@
       "score": 100,
       "title": "Psychic South Bank | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in South Bank. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/south-bank.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in South Bank, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection",
-        "psychic south bank"
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -156,19 +164,23 @@
       "score": 100,
       "title": "Psychic Wynnum | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Wynnum. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/wynnum.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Wynnum, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 3,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
+      "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
-        "demon protection"
+        "tarot readings brisbane",
+        "demon protection",
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -177,19 +189,23 @@
       "score": 100,
       "title": "Psychic Mt Gravatt | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Mt Gravatt. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/mt-gravatt.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Mt Gravatt, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 3,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
+      "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
-        "demon protection"
+        "tarot readings brisbane",
+        "demon protection",
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -198,20 +214,23 @@
       "score": 100,
       "title": "Psychic New Farm | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in New Farm. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/new-farm.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in New Farm, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection",
-        "psychic new farm"
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -220,20 +239,23 @@
       "score": 100,
       "title": "Psychic Paddington | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Paddington. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/paddington.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Paddington, Brisbane \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection",
-        "psychic paddington"
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -242,20 +264,23 @@
       "score": 100,
       "title": "Psychic Gold Coast | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Gold Coast. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/gold-coast.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Gold Coast \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
       "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection",
-        "psychic gold coast"
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -264,19 +289,23 @@
       "score": 100,
       "title": "Psychic Canberra | Clairvoyant & Tarot Readings | Charmaine",
       "description": "Charmaine is a trusted psychic & clairvoyant in Canberra. Accurate readings and spiritual healing. Book a session today.",
-      "h1_count": 4,
+      "canonical": "https://www.susancarrier.com/canberra.html",
+      "h1_count": 1,
       "h1_samples": [
-        "LIVE PSYCHIC READINGS \u2013 Only $1.97 Per Minute.",
         "Best Psychic &amp; Clairvoyant Readings in Canberra \u2013 Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 3,
+      "has_og": true,
+      "total_images": 26,
+      "missing_alts": 0,
+      "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane",
-        "demon protection"
+        "tarot readings brisbane",
+        "demon protection",
+        "phone psychic readings australia"
       ],
       "issues": []
     },
@@ -285,35 +314,40 @@
       "score": 100,
       "title": "About Charmaine | Psychic &amp; Clairvoyant Brisbane",
       "description": "Learn about Charmaine, Brisbane&#39;s trusted psychic clairvoyant medium with 30+ years experience in accurate readings, angel connection &amp; spirit guidance.",
-      "h1_count": 0,
-      "h1_samples": [],
+      "canonical": "https://www.susancarrier.com/about_us.html",
+      "h1_count": 1,
+      "h1_samples": [
+        "About Charmaine \u2013 Psychic, Clairvoyant &amp; Medium in Brisbane"
+      ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 2,
-      "matched_keywords": [
-        "psychic brisbane",
-        "clairvoyant brisbane"
-      ],
+      "has_og": true,
+      "total_images": 6,
+      "missing_alts": 0,
+      "matched_keywords_count": 0,
+      "matched_keywords": [],
       "issues": []
     },
     {
       "file": "book.html",
       "score": 100,
-      "title": "Psychic Books &amp; Clairvoyant Manuals | Charmaine Brisbane",
-      "description": "Discover psychic books and clairvoyant manuals by Charmaine in Brisbane. Learn spiritual development, angel connections, and demon protection.",
-      "h1_count": 2,
+      "title": "The New Age Bible - Clairvoyant Manual | Charmaine",
+      "description": "The New Age Bible - Clairvoyant Manual by Charmaine (Brisbane Psychic). Learn spiritual development, angel readings &amp; demon protection.",
+      "canonical": "https://www.susancarrier.com/book.html",
+      "h1_count": 1,
       "h1_samples": [
-        "BOOKS",
-        "REGISTER"
+        "The New Age Bible \u2013 Clairvoyant Manual &amp; Psychic Books by Charmaine"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
       "has_schema": true,
-      "matched_keywords_count": 3,
+      "has_og": true,
+      "total_images": 32,
+      "missing_alts": 0,
+      "matched_keywords_count": 2,
       "matched_keywords": [
-        "psychic brisbane",
-        "clairvoyant brisbane",
+        "tarot readings brisbane",
         "demon protection"
       ],
       "issues": []
@@ -323,16 +357,19 @@
       "score": 100,
       "title": "Reiki Healing & Courses Brisbane | Charmaine",
       "description": "Discover professional Reiki healing sessions and Reiki courses in Brisbane with Charmaine. Restore natural balance, energy, and spiritual peace.",
-      "h1_count": 0,
-      "h1_samples": [],
+      "canonical": "https://www.susancarrier.com/reiki.html",
+      "h1_count": 1,
+      "h1_samples": [
+        "Reiki Healing &amp; Spiritual Energy Balancing Brisbane"
+      ],
       "has_ga4": true,
       "has_perf_tracker": true,
-      "has_schema": false,
-      "matched_keywords_count": 2,
-      "matched_keywords": [
-        "psychic brisbane",
-        "clairvoyant brisbane"
-      ],
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 6,
+      "missing_alts": 0,
+      "matched_keywords_count": 0,
+      "matched_keywords": [],
       "issues": []
     },
     {
@@ -340,19 +377,19 @@
       "score": 100,
       "title": "Spiritual Protection & Spell Clearing Brisbane | Charmaine",
       "description": "Expert spiritual protection, curse clearing, and negative energy shielding in Brisbane by Charmaine. Safe, compassionate spiritual guidance.",
-      "h1_count": 2,
+      "canonical": "https://www.susancarrier.com/spells.html",
+      "h1_count": 1,
       "h1_samples": [
-        "Spells, Spell Protection",
-        "REGISTER"
+        "Spells, Spell Protection"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
-      "has_schema": false,
-      "matched_keywords_count": 2,
-      "matched_keywords": [
-        "psychic brisbane",
-        "clairvoyant brisbane"
-      ],
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 3,
+      "missing_alts": 0,
+      "matched_keywords_count": 0,
+      "matched_keywords": [],
       "issues": []
     },
     {
@@ -360,19 +397,19 @@
       "score": 100,
       "title": "House Clearings & Spirit Removal Brisbane | Charmaine",
       "description": "Professional haunted house clearings, spirit release, and spiritual space blessings across Brisbane by clairvoyant medium Charmaine.",
-      "h1_count": 2,
+      "canonical": "https://www.susancarrier.com/haunted_house.html",
+      "h1_count": 1,
       "h1_samples": [
-        "House Clearings",
-        "REGISTER"
+        "House Clearings"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
-      "has_schema": false,
-      "matched_keywords_count": 2,
-      "matched_keywords": [
-        "psychic brisbane",
-        "clairvoyant brisbane"
-      ],
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 4,
+      "missing_alts": 0,
+      "matched_keywords_count": 0,
+      "matched_keywords": [],
       "issues": []
     },
     {
@@ -380,18 +417,67 @@
       "score": 100,
       "title": "Home Blessing & Energy Clearing Brisbane | Charmaine",
       "description": "Bring harmony, peace, and positive spiritual energy into your home. Professional home blessings and spiritual space clearings in Brisbane by Charmaine.",
-      "h1_count": 2,
+      "canonical": "https://www.susancarrier.com/happy_home.html",
+      "h1_count": 1,
       "h1_samples": [
-        "Happy Home Mailer",
-        "REGISTER"
+        "Home Blessing &amp; Spiritual Energy Clearing Brisbane"
       ],
       "has_ga4": true,
       "has_perf_tracker": true,
-      "has_schema": false,
-      "matched_keywords_count": 2,
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 3,
+      "missing_alts": 0,
+      "matched_keywords_count": 0,
+      "matched_keywords": [],
+      "issues": []
+    },
+    {
+      "file": "tarot-readings-brisbane.html",
+      "score": 100,
+      "title": "Tarot Readings Brisbane | Clairvoyant Tarot | Charmaine",
+      "description": "Accurate tarot readings in Brisbane by Charmaine. 30+ years clairvoyant experience for love, career &amp; spirit guidance. Call 0411 839 534.",
+      "canonical": "https://www.susancarrier.com/tarot-readings-brisbane.html",
+      "h1_count": 1,
+      "h1_samples": [
+        "Tarot Readings Brisbane \u2013 Accurate Clairvoyant &amp; Tarot Card Readings by Charmaine"
+      ],
+      "has_ga4": true,
+      "has_perf_tracker": true,
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 2,
+      "missing_alts": 0,
+      "matched_keywords_count": 4,
       "matched_keywords": [
         "psychic brisbane",
-        "clairvoyant brisbane"
+        "clairvoyant brisbane",
+        "tarot readings brisbane",
+        "phone psychic readings australia"
+      ],
+      "issues": []
+    },
+    {
+      "file": "phone-psychic-readings-australia.html",
+      "score": 100,
+      "title": "Phone Psychic Readings Australia | 24/7 Readings | Charmaine",
+      "description": "Direct 24/7 phone psychic readings across Australia with Charmaine. 30-min clairvoyant, medium &amp; tarot calls for $100. Call 0411 839 534.",
+      "canonical": "https://www.susancarrier.com/phone-psychic-readings-australia.html",
+      "h1_count": 1,
+      "h1_samples": [
+        "Phone Psychic Readings Australia \u2013 Direct 24/7 Clairvoyant &amp; Tarot Readings with Charmaine"
+      ],
+      "has_ga4": true,
+      "has_perf_tracker": true,
+      "has_schema": true,
+      "has_og": true,
+      "total_images": 2,
+      "missing_alts": 0,
+      "matched_keywords_count": 3,
+      "matched_keywords": [
+        "psychic brisbane",
+        "tarot readings brisbane",
+        "phone psychic readings australia"
       ],
       "issues": []
     }
